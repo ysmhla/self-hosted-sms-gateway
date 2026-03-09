@@ -1,0 +1,5 @@
+<?php
+// Secure Configuration for SMS API
+define('SMS_API_KEY', 'YOUR_API_KEY_HERE'); // Generate a secure key (e.g. openssl rand -hex 16)
+define('TUNNEL_URL', 'http://127.0.0.1:8080/send_sms');
+?>
